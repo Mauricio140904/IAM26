@@ -15,3 +15,18 @@ Für Blei liegt der Energy loss bei $\Delta E \approx 7.561$ MeV.
 Wie in Task b gilt für ein sheet mit Dicke $0.2$ cm für Eisen $\frac{\Delta E}{\rho \Delta x} = 4.43$ $\frac{\text{MeV} \text{cm}^2}{\text{g}}$ und für Blei $\frac{\Delta E}{\rho \Delta x} = 3.33$ $\frac{\text{MeV} \text{cm}^2}{\text{g}}$
 
 ## Task d:
+<figure align="center">
+  <img src="geant4/Landau_Fit.png" alt="Landau Fit" width="60%">
+</figure>
+
+Bei durchqueren des Sheets werden secondary particles aus dem Gitter heraus geschlagen und dabei verlassen einige auch das Gitter. Durch das herausschlagen von Teilchen ist effektiv weniger Energie des $\mu$ im Sheet deposited, als das $\mu$ eigentlich verloren hat.  
+
+## Task e:
+<figure align="center">
+  <img src="geant4/loss_betagamma_all.png" alt="Landau Fit_all" width="60%">
+</figure>
+<figure align="center">
+  <img src="geant4/mean_dEdx_vs_betagamma.png" alt="Landau Fit_all" width="60%">
+</figure>
+
+Für $\beta\gamma = 0.1$ ist der $\mu$ Impuls zu gering um das Kupfer sheet sauber zu durchdringen. Der Landau fit beschreibt aber nur Teilchen mit einem Impuls hoch genug, um ein Material zu durchdringen; Genau genommen sogar am besten, wenn es genug Energie hat, sodass es vor und nach dem Sheet kaum Energieänderung stattgefunden hat. 

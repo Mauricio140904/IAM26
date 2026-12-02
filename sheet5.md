@@ -8,4 +8,10 @@ Bei einem pmin von 0.01 ist das beobachtete Verhalten des $\mu^+$ wie folgt: \\
 
 ## Task b:
 Die Energie des $\mu^+$ ist beim Verlassen des Copper sheets 0.998 GeV. Vor dem Sheet war die Energie 1.00557 GeV, also gilt $\Delta E \approx 7.57$ MeV. Für das Sheet mit Dicke $0.2$ cm ist $\frac{\Delta E}{\rho \Delta x} = 4.22$ $\frac{\text{MeV} \text{cm}^2}{\text{g}}$.
- 
+
+## Task c:
+Für Eisen liegt der Energy loss bei $\Delta E \approx 6.97$ MeV.
+Für Blei liegt der Energy loss bei $\Delta E \approx 7.561$ MeV. 
+Wie in Task b gilt für ein sheet mit Dicke $0.2$ cm für Eisen $\frac{\Delta E}{\rho \Delta x} = 4.43$ $\frac{\text{MeV} \text{cm}^2}{\text{g}}$ und für Blei $\frac{\Delta E}{\rho \Delta x} = 3.33$ $\frac{\text{MeV} \text{cm}^2}{\text{g}}$
+
+## Task d:

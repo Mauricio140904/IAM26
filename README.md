@@ -12,3 +12,4 @@ The Geant4 exercises in [geant4/](geant4/README.md) need a second Codespace with
 - [Sheet 3](sheet_03.md)
 - [Sheet 4](sheet_04.md)
 - [Sheet 5](sheet_05.md)
+- [Sheet 6](sheet_06.md)

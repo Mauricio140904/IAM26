@@ -443,6 +443,13 @@ void TutorialApplication::FinishEvent() {
   //	    <<endl;
   // hEdepLong->Reset();
   // hEdepTrans->Reset();
+
+  // Stepping() locates every energy deposit with gGeoManager->SearchNode().
+  // A deposit outside the world volume leaves the navigator "outside", and
+  // then GetPath() returns " " even after CdTop()/CdDown() (e.g. in
+  // updateClusters() of tracking2.C): reset it for the analysis macros.
+  gGeoManager->SetOutside(kFALSE);
+  gGeoManager->CdTop();
 }
 
 //______________________________________________________________________________
